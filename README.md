@@ -4,7 +4,7 @@ An interactive Power BI dashboard analyzing workforce, attrition, employee engag
 
 ## Dashboard Preview
 
-![HR WorkForce OverView and Analysis](HR_WorkForce_Overview%20%26%20Analysis.png)
+![HR WorkForce OverView & WorForce Analytics](HR_WorkForce_Overview%20%26%20WorkForce_Analytics.png)
 
 ![Employee Engagement and Recruitment Analytics](Employee_Engagement%20%26%20Recruitment_Analytics.png)
 
