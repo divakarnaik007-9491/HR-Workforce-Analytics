@@ -4,12 +4,13 @@ An interactive Power BI dashboard analyzing workforce, attrition, employee engag
 
 ## Dashboard Preview
 
-![HR_WorkForce_OverView & WorForce_Analytics]
+## Dashboard Preview
 
-![Employee_Engagement & Recruitment_Analytics]
+![HR Workforce Overview and Workforce Analysis](HR_WorkForce_Overview%20%26%20Workforce_Analytics.png)
 
-![Training & Development]
+![Employee Engagement and Recruitment Analytics](Employee_Engagement%20%26%20Recruitment_Analytics.png)
 
+![Training and Development](Training%20%26%20Development.png)
 ## Project Overview
 
 This project explores HR data to summarize workforce composition and examine employee attrition, engagement, recruitment, and training.
